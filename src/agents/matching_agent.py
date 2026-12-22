@@ -888,35 +888,5 @@ class MatchingAgent:
         return processed_results
 
 
-@dataclass
-class DetailedSkillsScore:
-    """Detailed skills scoring result."""
-    skills_score: float = 0.0
-    technical_skills_score: float = 0.0
-    soft_skills_score: float = 0.0
-    domain_skills_score: float = 0.0
-    tools_score: float = 0.0
-    certifications_score: float = 0.0
-    matched_skills: List[str] = None
-    missing_skills: List[str] = None
-    
-    def __post_init__(self):
-        if self.matched_skills is None:
-            self.matched_skills = []
-        if self.missing_skills is None:
-            self.missing_skills = []
-
-
-# Global matching agent instance
-matching_agent = MatchingAgent()    missing_
-skills: List[str] = None
-    
-    def __post_init__(self):
-        if self.matched_skills is None:
-            self.matched_skills = []
-        if self.missing_skills is None:
-            self.missing_skills = []
-
-
 # Global matching agent instance
 matching_agent = MatchingAgent()
