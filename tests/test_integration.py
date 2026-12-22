@@ -15,8 +15,7 @@ from src.agents.interview_agent import interview_agent
 from src.agents.orchestrator import recruitment_orchestrator, RecruitmentWorkflowConfig
 from src.models.schemas import ShortlistingCriteria
 
-class 
-TestIntegration:
+class TestIntegration:
     """Integration tests for the complete recruitment workflow."""
     
     @pytest.fixture

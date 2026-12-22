@@ -19,8 +19,7 @@ from src.models.schemas import (
 )
 from src.agents.matching_agent import matching_agent
 from src.agents.cv_processing_agent import cv_processing_agent
-route
-r = APIRouter(prefix="/matching", tags=["Matching"])
+router = APIRouter(prefix="/matching", tags=["Matching"])
 
 
 @router.post("/match/{job_id}/{candidate_id}", response_model=MatchResult)

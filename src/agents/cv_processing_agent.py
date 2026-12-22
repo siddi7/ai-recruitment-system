@@ -886,17 +886,7 @@ class CVProcessingAgent:
         
         total_months = sum(exp.duration_months for exp in work_experience)
         return round(total_months / 12, 1)
-        common_languages = [
-            'english', 'spanish', 'french', 'german', 'chinese', 'japanese',
-            'korean', 'portuguese', 'italian', 'russian', 'arabic', 'hindi'
-        ]
-        
-        for lang in common_languages:
-            if lang in text.lower() and lang not in [l.lower() for l in languages]:
-                languages.append(lang.title())
-        
-        return languages[:5]  # Limit to 5 languages
-    
+
     def _calculate_confidence(self, profile: CandidateProfile, text: str) -> float:
         """Calculate confidence score for extracted profile."""
         score = 0.0
